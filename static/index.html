@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <script src="./main.js" defer></script>
+        <link rel="stylesheet" href="./styles.css">
+    </head>
+    <body>
+        <div id="loginForm" class="login-container" style="display: none;">
+            <h1>Dragon's Gift Tracker!</h1>
+            <img src="gift.png">
+            <p>Enter password to continue</p>
+            <input id="passwordInput" type="password" placeholder="Password" required>
+            <button id="loginBtn">Login</button>
+            <div id="loginError" class="error"></div>
+        </div>
+        
+        <div id="mainContent" class="content" style="display: none;">
+            <h1>Dragon's Gift Tracker!</h1>
+            <img src="gift.png">
+            <p>Tracking gifts since 2025</p>
+            <form id="giftForm">
+                <label for="name">First name: </label>
+                <input id="name" type="text" name="name" required>
+                <br>
+                <label for="gift">Gift: </label>
+                <input id="gift" type="text" name="gift" required>
+                <br>
+                <input type="submit" value="Submit!">
+            </form>
+            <div id="gifts"></div>
+        </div>
+    </body>
+</html>
